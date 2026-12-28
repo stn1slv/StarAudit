@@ -1,7 +1,5 @@
-# StarAudit
-
 <p align="center">
-    <img width="300" src="img/logo.png"/>
+  <img src="img/banner.png" alt="StarAudit: detects suspicious GitHub stars" width="800">
 </p>
 
 > [!NOTE]
@@ -209,4 +207,3 @@ In fast mode, the trust scan checks the first 200 users and then takes random sl
 ## Thanks
 
 Inspired by [spencerkimball/stargazers](https://github.com/spencerkimball/stargazers).
-The original Go gopher was designed by [Renee French](http://reneefrench.blogspot.com).
